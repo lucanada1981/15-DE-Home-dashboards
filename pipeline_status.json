@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:40:04+01:00",
+  "generated_at": "2026-11-30T18:07:33+01:00",
   "end_date": "2026-11-29",
   "status": "warning",
   "steps": {
@@ -15,7 +15,8 @@
     "FASE 2 - DB Orario": "ok",
     "FASE 3 - DB Giornaliero": "ok",
     "FASE 4 - Dashboard": "ok",
-    "FASE 5 - Dashboard 2": "ok"
+    "FASE 5 - Dashboard 2": "ok",
+    "FASE 6 - Export energia": "ok"
   },
   "sources": {
     "shelly": {
@@ -53,7 +54,7 @@
     },
     "meteostat": {
       "file": "meteostat_DB.xlsx",
-      "last": "2026-11-30 17:00:00",
+      "last": "2026-11-30 18:00:00",
       "lag_days": -1,
       "status": "ok",
       "missing_hours_14d": 0
@@ -63,6 +64,13 @@
       "last": "2026-11-29 00:00:00",
       "lag_days": 0,
       "status": "ok"
+    },
+    "energia_json": {
+      "file": "energia.json",
+      "last": "2026-11-29",
+      "lag_days": 0,
+      "status": "ok",
+      "rows": 1125
     },
     "prezzi": {
       "file": "prezzi_DB.xlsx",
