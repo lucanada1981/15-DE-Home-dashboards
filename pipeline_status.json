@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-11-30T14:55:12+01:00",
+  "end_date": "2026-11-29",
+  "status": "warning",
+  "steps": {
+    "0 - Date": "ok (auto 2026-11-29)",
+    "2 - Shelly": "ok",
+    "3 - Fusion Solar": "ok",
+    "4 - Prezzi": "ok",
+    "5 - Netatmo": "ok",
+    "6 - Home Coach": "ok",
+    "7 - Meteostat": "ok",
+    "8 - Shelly Labeling": "ok",
+    "FASE 1 - Download": "ok (auto 2026-11-29)",
+    "FASE 2 - DB Orario": "ok",
+    "FASE 3 - DB Giornaliero": "ok",
+    "FASE 4 - Dashboard": "ok",
+    "FASE 5 - Dashboard 2": "ok"
+  },
+  "sources": {
+    "shelly": {
+      "file": "shelly_DB.xlsx",
+      "last": "2026-11-29 23:00:00",
+      "lag_days": 0,
+      "status": "ok",
+      "missing_hours_14d": 0
+    },
+    "fusion": {
+      "file": "Fusion_DB.xlsx",
+      "last": "2026-11-29 00:00:00",
+      "lag_days": 0,
+      "status": "ok"
+    },
+    "netatmo": {
+      "file": "netatmo_DB.xlsx",
+      "last": "2026-11-30 00:00:00",
+      "lag_days": -1,
+      "status": "warning",
+      "imputed_hours_14d": 7,
+      "notes": [
+        "7 ore imputate negli ultimi 14 giorni"
+      ]
+    },
+    "homecoach": {
+      "file": "homecoach_DB.xlsx",
+      "last": "2026-11-30 00:30:00",
+      "lag_days": -1,
+      "status": "warning",
+      "missing_hours_14d": 7,
+      "notes": [
+        "7 ore mancanti negli ultimi 14 giorni"
+      ]
+    },
+    "meteostat": {
+      "file": "meteostat_DB.xlsx",
+      "last": "2026-11-30 14:00:00",
+      "lag_days": -1,
+      "status": "ok",
+      "missing_hours_14d": 0
+    },
+    "db_giornaliero": {
+      "file": "DB_giornaliero.xlsx",
+      "last": "2026-11-29 00:00:00",
+      "lag_days": 0,
+      "status": "ok"
+    },
+    "prezzi": {
+      "file": "prezzi_DB.xlsx",
+      "last": "10/2026",
+      "lag_months": 1,
+      "status": "ok",
+      "last_by_component": {
+        "bolletta": "10/2026",
+        "pun": "10/2026",
+        "rid": "10/2026"
+      }
+    }
+  }
+}
