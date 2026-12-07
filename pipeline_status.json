@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T13:39:49+01:00",
-  "end_date": "2026-12-05",
+  "generated_at": "2026-12-07T15:15:51+01:00",
+  "end_date": "2026-12-06",
   "status": "ok",
   "steps": {
-    "0 - Date": "ok (auto 2026-12-05)",
+    "0 - Date": "ok (auto 2026-12-06)",
     "2 - Shelly": "ok",
     "3 - Fusion Solar": "ok",
     "4 - Prezzi": "ok",
@@ -11,7 +11,7 @@
     "6 - Home Coach": "ok",
     "7 - Meteostat": "ok",
     "8 - Shelly Labeling": "ok",
-    "FASE 1 - Download": "ok (auto 2026-12-05)",
+    "FASE 1 - Download": "ok (auto 2026-12-06)",
     "FASE 2 - DB Orario": "ok",
     "FASE 3 - DB Giornaliero": "ok",
     "FASE 4 - Dashboard": "ok",
@@ -21,50 +21,50 @@
   "sources": {
     "shelly": {
       "file": "shelly_DB.xlsx",
-      "last": "2026-12-05 23:00:00",
+      "last": "2026-12-06 23:00:00",
       "lag_days": 0,
       "status": "ok",
       "missing_hours_14d": 0
     },
     "fusion": {
       "file": "Fusion_DB.xlsx",
-      "last": "2026-12-05 00:00:00",
+      "last": "2026-12-06 00:00:00",
       "lag_days": 0,
       "status": "ok"
     },
     "netatmo": {
       "file": "netatmo_DB.xlsx",
-      "last": "2026-12-06 00:00:00",
+      "last": "2026-12-07 00:00:00",
       "lag_days": -1,
       "status": "ok",
       "imputed_hours_14d": 0
     },
     "homecoach": {
       "file": "homecoach_DB.xlsx",
-      "last": "2026-12-06 00:30:00",
+      "last": "2026-12-07 00:30:00",
       "lag_days": -1,
       "status": "ok",
       "missing_hours_14d": 0
     },
     "meteostat": {
       "file": "meteostat_DB.xlsx",
-      "last": "2026-12-06 13:00:00",
+      "last": "2026-12-07 15:00:00",
       "lag_days": -1,
       "status": "ok",
       "missing_hours_14d": 0
     },
     "db_giornaliero": {
       "file": "DB_giornaliero.xlsx",
-      "last": "2026-12-05 00:00:00",
+      "last": "2026-12-06 00:00:00",
       "lag_days": 0,
       "status": "ok"
     },
     "energia_json": {
       "file": "energia.json",
-      "last": "2026-12-05",
+      "last": "2026-12-06",
       "lag_days": 0,
       "status": "ok",
-      "rows": 1131
+      "rows": 1132
     },
     "prezzi": {
       "file": "prezzi_DB.xlsx",
