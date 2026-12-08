@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T09:27:38+01:00",
+  "generated_at": "2026-12-08T15:34:00+01:00",
   "end_date": "2026-12-07",
-  "status": "warning",
+  "status": "ok",
   "steps": {
     "0 - Date": "ok (auto 2026-12-07)",
     "2 - Shelly": "ok",
@@ -28,9 +28,9 @@
     },
     "fusion": {
       "file": "Fusion_DB.xlsx",
-      "last": "2026-12-06 00:00:00",
-      "lag_days": 1,
-      "status": "warning"
+      "last": "2026-12-07 00:00:00",
+      "lag_days": 0,
+      "status": "ok"
     },
     "netatmo": {
       "file": "netatmo_DB.xlsx",
@@ -48,7 +48,7 @@
     },
     "meteostat": {
       "file": "meteostat_DB.xlsx",
-      "last": "2026-12-08 09:00:00",
+      "last": "2026-12-08 15:00:00",
       "lag_days": -1,
       "status": "ok",
       "missing_hours_14d": 0
