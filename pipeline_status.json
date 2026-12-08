@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:34:00+01:00",
+  "generated_at": "2026-12-08T21:25:22+01:00",
   "end_date": "2026-12-07",
   "status": "ok",
   "steps": {
@@ -48,7 +48,7 @@
     },
     "meteostat": {
       "file": "meteostat_DB.xlsx",
-      "last": "2026-12-08 15:00:00",
+      "last": "2026-12-08 21:00:00",
       "lag_days": -1,
       "status": "ok",
       "missing_hours_14d": 0
