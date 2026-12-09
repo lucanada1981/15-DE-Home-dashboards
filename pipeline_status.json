@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-09T05:52:23+01:00",
+  "generated_at": "2026-12-09T20:09:59+01:00",
   "end_date": "2026-12-08",
   "status": "ok",
+  "ultimo_giorno_completo": "2026-12-08",
+  "completezza": {
+    "ultimo_giorno_completo": "2026-12-08",
+    "limitato_da": [],
+    "copertura_fonti": {
+      "shelly": "2026-12-08",
+      "fusion": "2026-12-08",
+      "netatmo": "2026-12-08",
+      "homecoach": "2026-12-08",
+      "meteostat": "2026-12-08"
+    }
+  },
   "steps": {
     "0 - Date": "ok (auto 2026-12-08)",
     "2 - Shelly": "ok",
@@ -48,7 +60,7 @@
     },
     "meteostat": {
       "file": "meteostat_DB.xlsx",
-      "last": "2026-12-09 05:00:00",
+      "last": "2026-12-09 20:00:00",
       "lag_days": -1,
       "status": "ok",
       "missing_hours_14d": 0
