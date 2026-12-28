@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:15:12+01:00",
+  "generated_at": "2026-12-28T19:47:25+01:00",
   "end_date": "2026-12-27",
   "status": "ok",
   "ultimo_giorno_completo": "2026-12-27",
@@ -49,7 +49,7 @@
       "last": "2026-12-28 00:00:00",
       "lag_days": -1,
       "status": "ok",
-      "imputed_hours_14d": 3
+      "imputed_hours_14d": 0
     },
     "homecoach": {
       "file": "homecoach_DB.xlsx",
@@ -60,7 +60,7 @@
     },
     "meteostat": {
       "file": "meteostat_DB.xlsx",
-      "last": "2026-12-28 01:00:00",
+      "last": "2026-12-28 19:00:00",
       "lag_days": -1,
       "status": "ok",
       "missing_hours_14d": 0
@@ -84,8 +84,8 @@
       "lag_months": 2,
       "status": "ok",
       "last_by_component": {
-        "bolletta": "10/2026",
-        "pun": "10/2026",
+        "bolletta": "11/2026",
+        "pun": "11/2026",
         "rid": "10/2026"
       }
     }
