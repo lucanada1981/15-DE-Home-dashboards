@@ -1,21 +1,21 @@
 {
-  "generated_at": "2027-01-01T01:12:46+01:00",
-  "end_date": "2026-12-31",
-  "status": "ok",
-  "ultimo_giorno_completo": "2026-12-31",
+  "generated_at": "2027-01-02T01:13:58+01:00",
+  "end_date": "2027-01-01",
+  "status": "warning",
+  "ultimo_giorno_completo": "2027-01-01",
   "completezza": {
-    "ultimo_giorno_completo": "2026-12-31",
+    "ultimo_giorno_completo": "2027-01-01",
     "limitato_da": [],
     "copertura_fonti": {
-      "shelly": "2026-12-31",
-      "fusion": "2026-12-31",
-      "netatmo": "2026-12-31",
-      "homecoach": "2026-12-31",
-      "meteostat": "2026-12-31"
+      "shelly": "2027-01-01",
+      "fusion": "2027-01-01",
+      "netatmo": "2027-01-01",
+      "homecoach": "2027-01-01",
+      "meteostat": "2027-01-01"
     }
   },
   "steps": {
-    "0 - Date": "ok (auto 2026-12-31)",
+    "0 - Date": "ok (auto 2027-01-01)",
     "2 - Shelly": "ok",
     "3 - Fusion Solar": "ok",
     "4 - Prezzi": "ok",
@@ -23,7 +23,7 @@
     "6 - Home Coach": "ok",
     "7 - Meteostat": "ok",
     "8 - Shelly Labeling": "ok",
-    "FASE 1 - Download": "ok (auto 2026-12-31)",
+    "FASE 1 - Download": "ok (auto 2027-01-01)",
     "FASE 2 - DB Orario": "ok",
     "FASE 3 - DB Giornaliero": "ok",
     "FASE 4 - Dashboard": "ok",
@@ -33,56 +33,56 @@
   "sources": {
     "shelly": {
       "file": "shelly_DB.xlsx",
-      "last": "2026-12-31 23:00:00",
+      "last": "2027-01-01 23:00:00",
       "lag_days": 0,
       "status": "ok",
       "missing_hours_14d": 0
     },
     "fusion": {
       "file": "Fusion_DB.xlsx",
-      "last": "2026-12-31 00:00:00",
+      "last": "2027-01-01 00:00:00",
       "lag_days": 0,
       "status": "ok"
     },
     "netatmo": {
       "file": "netatmo_DB.xlsx",
-      "last": "2027-01-01 00:00:00",
+      "last": "2027-01-02 00:00:00",
       "lag_days": -1,
       "status": "ok",
-      "imputed_hours_14d": 2
+      "imputed_hours_14d": 3
     },
     "homecoach": {
       "file": "homecoach_DB.xlsx",
-      "last": "2027-01-01 00:30:00",
+      "last": "2027-01-02 00:30:00",
       "lag_days": -1,
       "status": "ok",
       "missing_hours_14d": 0
     },
     "meteostat": {
       "file": "meteostat_DB.xlsx",
-      "last": "2027-01-01 00:00:00",
+      "last": "2027-01-02 01:00:00",
       "lag_days": -1,
       "status": "ok",
       "missing_hours_14d": 0
     },
     "db_giornaliero": {
       "file": "DB_giornaliero.xlsx",
-      "last": "2026-12-31 00:00:00",
+      "last": "2027-01-01 00:00:00",
       "lag_days": 0,
       "status": "ok"
     },
     "energia_json": {
       "file": "energia.json",
-      "last": "2026-12-31",
+      "last": "2027-01-01",
       "lag_days": 0,
       "status": "ok",
-      "rows": 1157
+      "rows": 1158
     },
     "prezzi": {
       "file": "prezzi_DB.xlsx",
       "last": "10/2026",
-      "lag_months": 2,
-      "status": "ok",
+      "lag_months": 3,
+      "status": "warning",
       "last_by_component": {
         "bolletta": "11/2026",
         "pun": "11/2026",
